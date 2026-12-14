@@ -1,73 +1,118 @@
-<div align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated profile banner" width="100%" />
+ <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" /> I'm Aryan (ar0x)</h1>
 
-  <h1>Hey, I'm Aryan <code>ar0x</code> 👋</h1>
-  <h3>Full-stack builder · AI explorer · Linux enjoyer</h3>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-  <p>
-    <a href="https://github.com/ar0x1"><img src="https://img.shields.io/badge/GitHub-ar0x1-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-    <a href="https://ar0imex.ai.studio"><img src="https://img.shields.io/badge/Explore-Ar0imex-7c3aed?style=for-the-badge" alt="Ar0imex" /></a>
-  </p>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=ar0x1&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-  <p><em>Building ideas into software, one experiment at a time.</em></p>
-</div>
+## 📌 About Me
 
----
-
-## ⚡ The short version
-
-```text
-Name       Aryan Kumar (ar0x)
-Focus      AI, LLMs, software & web technologies
-Mode       Build · learn · iterate
-Setup      Linux
-Motto      “Do Not Compliment.”
+```bash
+┌──(whoami)
+│
+├── Name      : Aryan Kumar (ar0x)
+├── Role      : Full-Stack Vibecoder/AI Developer
+├── OS        : Linux
+├── Focus     : AI, LLMs, Software & Web Technologies
+├── Languages : HTML, CSS, JS , Typescript, Python  (and more)
+├── Hobbies   : Building tools, Learning, Mastering AI
+│
+└── Motto     : "Do Not Compliment."
 ```
 
-I'm a full-stack developer and AI enthusiast who likes turning curious ideas into real projects. I enjoy exploring how software, web technologies, and AI can come together to make useful things.
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=ar0x1&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## 🚀 Things I've built
+🚀 Explore My Projects
 
-| Project | What it is |
-| --- | --- |
-| [🌐 Ar0imex](https://ar0imex.ai.studio) | A project from my corner of the internet |
-| [✨ Aura](https://itsaura.ai.studio) | One of my experiments and creations |
-| [🖼️ Pixiora](https://pixiora.netlify.app) | Another idea brought to life |
+<p align="center">
+  <a href="https://ar0imex.ai.studio">
+    <strong>🌐 Ar0imex</strong>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://itsaura.ai.studio">
+    <strong>✨ Aura</strong>
+  </a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="https://pixiora.netlify.app">
+    <strong>🖼️ Pixiora</strong>
+  </a>
+</p>
 
-> Take a look around — these projects are snapshots of what I'm learning and making.
+<p align="center">
+  <sub>Some of my ideas, experiments, and projects brought to life.</sub>
+</p>
 
-## 🧰 My toolkit
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=ar0x1&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=fff) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=fff) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=fff) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=fff)
+## 🛠️ Languages & Tools
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=fff) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=fff) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=fff) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=fff) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=fff)
+<p align="left">
+  <strong>💻 Languages</strong>&nbsp;&nbsp; ━━━━━➤ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="38" height="38" alt="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="38" height="38" alt="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="38" height="38" alt="PHP"/>
+</p>
 
-**Backend & data**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=fff) ![Express](https://img.shields.io/badge/Express-000?style=flat-square&logo=express&logoColor=fff) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=fff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=fff) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=fff) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=fff)
+<p align="left">
+  <strong>🎨 Frontend</strong>&nbsp;&nbsp; ━━━━━➤ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="38" height="38" alt="React"/>
+  <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="38" height="38" alt="Next.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3"/>
+  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="38" height="38" alt="Tailwind"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" width="38" height="38" alt="Bootstrap"/>
+</p>
 
-**Cloud, DevOps & tools**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=fff) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=fff) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=fff) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=fff) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=fff)  
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=fff) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=fff) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=fff) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=fff) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=fff)
+<p align="left">
+  <strong>⚙️ Backend</strong>&nbsp;&nbsp; ━━━━━━━➤ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" width="38" height="38" alt="Express"/>
+</p>
 
-## 📊 The GitHub corner
+<p align="left">
+  <strong>🗄️ Database</strong>&nbsp;&nbsp; ━━━━━➤ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="38" height="38" alt="MongoDB"/>
+  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" width="38" height="38" alt="SQLite"/>
+</p>
+
+<p align="left">
+  <strong>☁️ DevOps & Cloud</strong>&nbsp;&nbsp; ━━━➤ &nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="38" height="38" alt="Docker"/>
+  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="38" height="38" alt="Kubernetes"/>
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="38" height="38" alt="AWS"/>
+  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="38" height="38" alt="Google Cloud"/>
+  <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" width="38" height="38" alt="Azure"/>
+</p>
+
+<p align="left">
+  <strong>🔧 Tools</strong>&nbsp;&nbsp; ━━━━━━━➤ &nbsp;
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="38" height="38" alt="Git"/>
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" width="38" height="38" alt="VS Code"/>
+  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="38" height="38" alt="Figma"/>
+  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="38" height="38" alt="Postman"/>
+  <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" width="38" height="38" alt="Vite"/>
+</p>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=ar0x1&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🔗 Connect with Me
+
+<p align="center">
+  <a href="mailto:killtoneizuku@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" />
+  </a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
+</picture>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ar0x1&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Aryan's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ar0x1&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-  <br />
-  <img src="https://streak-stats.demolab.com?user=ar0x1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</div>
-
-## 🤝 Say hello
-
-Got an interesting idea, a cool project, or a question? Find me here:
-
-- 💌 [Email me](mailto:killtoneizuku@gmail.com)
-- 🐙 [GitHub: @ar0x1](https://github.com/ar0x1)
-- 🌐 [Ar0imex](https://ar0imex.ai.studio)
-
-<div align="center">
-  <sub>“I have many Tokens, I have 0 Ideas” — ar0x</sub>
+  <sub>ar0x · I have many Tokens, I have 0 Ideas</sub>
 </div>
